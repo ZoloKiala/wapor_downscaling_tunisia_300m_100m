@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# OS files
+.DS_Store
+
+# Data
+data/
+outputs/
+*.tif
+*.tiff
+*.jp2
+*.img
+*.nc
+
+# Models & caches
+*.joblib
+*.pkl
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Python build
+build/
+dist/
+*.egg-info/
